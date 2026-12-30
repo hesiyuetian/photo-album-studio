@@ -1,0 +1,531 @@
+{
+  "schemaVersion": "0.1.0",
+  "themeId": "child_growth",
+  "name": "儿童成长纪念",
+  "englishName": "Childhood Keepsake",
+  "category": "family_child",
+  "ageRange": "0-6岁",
+  "subScenarios": [
+    {
+      "id": "first_birthday",
+      "label": "周岁纪念",
+      "recommendedDefault": true,
+      "enabledOptionalChapterIds": ["ch_newborn", "ch_first_birthday"]
+    },
+    {
+      "id": "yearly_growth",
+      "label": "年度成长记（1-6岁）",
+      "recommendedDefault": false,
+      "enabledOptionalChapterIds": ["ch_little_explorer", "ch_kid_quotes"]
+    },
+    {
+      "id": "hundred_days",
+      "label": "满月 / 百天纪念",
+      "recommendedDefault": false,
+      "enabledOptionalChapterIds": ["ch_newborn"]
+    },
+    {
+      "id": "birthday_gift",
+      "label": "儿童生日礼物（亲友赠礼）",
+      "recommendedDefault": false,
+      "enabledOptionalChapterIds": ["ch_friends_wishes"]
+    }
+  ],
+  "recommendedStyleIds": ["warm_minimal", "retro_film"],
+  "defaultStyleId": "warm_minimal",
+  "styleOverrides": {
+    "warm_minimal": {
+      "paperBg": "#FAF8F4",
+      "textPrimary": "#2E2B27",
+      "textSecondary": "#7C746B",
+      "accentLine": "#D9CBB8",
+      "filterPreset": "warm_soft_skin"
+    },
+    "retro_film": {
+      "paperBg": "#F5F1E8",
+      "textPrimary": "#2B2623",
+      "textSecondary": "#8A7F73",
+      "accentLine": "#B87D5B",
+      "filterPreset": "warm_film_subtle"
+    }
+  },
+  "slotLimits": {
+    "coverTitle": 12,
+    "coverSubtitle": 20,
+    "chapterTitle": 12,
+    "chapterEpigraph": 32,
+    "photoCaption": 35,
+    "storyBody": 90,
+    "letterBody": 220,
+    "backCoverNote": 30
+  },
+  "metadataFields": [
+    {
+      "key": "childNickname",
+      "label": "宝宝小名",
+      "placeholder": "如：糯米、一一、小满",
+      "required": true,
+      "maxChars": 8
+    },
+    {
+      "key": "milestoneLabel",
+      "label": "年龄或纪念节点",
+      "placeholder": "如：一岁纪念、三岁快乐、2025成长记",
+      "required": true,
+      "maxChars": 12
+    },
+    {
+      "key": "dateRange",
+      "label": "记录时间",
+      "placeholder": "如：2025.03.18 — 2026.03.18",
+      "required": false,
+      "maxChars": 24
+    },
+    {
+      "key": "stats",
+      "label": "身高 / 体重（选填）",
+      "placeholder": "如：76cm · 10.2kg",
+      "required": false,
+      "maxChars": 20
+    },
+    {
+      "key": "favoriteThing",
+      "label": "最近最喜欢的事物（选填）",
+      "placeholder": "如：小黄鸭、挖土机、听绘本",
+      "required": false,
+      "maxChars": 20
+    },
+    {
+      "key": "giversSignature",
+      "label": "落款",
+      "placeholder": "如：爸爸妈妈、外公外婆",
+      "required": true,
+      "maxChars": 12
+    }
+  ],
+  "coverPresets": {
+    "titles": [
+      "你好，一岁的{childNickname}",
+      "慢慢长大，慢慢发光",
+      "{childNickname}的童年小传",
+      "这一年，谢谢你来",
+      "小小孩的大世界",
+      "收集你的每一次大笑",
+      "在爱里长大",
+      "{childNickname}，{milestoneLabel}"
+    ],
+    "subtitles": [
+      "{childNickname}{milestoneLabel} · {dateRange}",
+      "写给{childNickname}的第一本纸质童年书",
+      "记录你一点一点长大的珍贵日常",
+      "A LITTLE BOOK OF GROWING UP"
+    ]
+  },
+  "backCoverPresets": [
+    "慢慢长大，不必着急，我们一直都在你身后。",
+    "翻开这一页时，你大概又长高了一点点。",
+    "童年很短，但被爱记住的瞬间会发光很久。",
+    "愿你永远保有好奇、自由，与随时大笑的能力。",
+    "给未来长大后的你：你一直都被深深爱着。"
+  ],
+  "chapters": [
+    {
+      "chapterId": "ch_first_glimpse",
+      "title": "初见与欢喜",
+      "altTitles": ["你好，小小孩", "这一年的模样", "小小的主角"],
+      "isDefault": true,
+      "order": 1,
+      "photoRange": { "min": 1, "recommendedLight": 5, "recommendedStandard": 8 },
+      "recommendedLayouts": ["chapter_divider", "single_breath", "one_large_two_small"],
+      "epigraphOptions": [
+        "自从你来到这个世界，每一天都有了崭新的样子。",
+        "小小的眉眼，藏着我们一整年最柔软的欢喜。",
+        "翻开第一页，想先记住你现在干干净净的笑容。"
+      ],
+      "promptQuestions": [
+        "看到这张照片时，你脑海里第一个浮现的细节是什么？",
+        "这一年里，宝宝哪个小表情让你百看不厌？"
+      ],
+      "sampleCaptions": [
+        "刚睡醒时的头发永远翘起一撮，揉着眼睛冲我笑。",
+        "小小的手掌，握住了我们全部的温柔。",
+        "你笑起来眼睛弯成月牙，好像把全世界的晴天都装了进去。"
+      ]
+    },
+    {
+      "chapterId": "ch_daily_sparkles",
+      "title": "藏在日常里的小闪光",
+      "altTitles": ["慢悠悠的日子", "可可爱爱的日常", "平凡却发亮的日子"],
+      "isDefault": true,
+      "order": 2,
+      "photoRange": { "min": 2, "recommendedLight": 11, "recommendedStandard": 18 },
+      "recommendedLayouts": ["chapter_divider", "grid_four_spread", "dual_vertical_spread"],
+      "epigraphOptions": [
+        "最想留住的，其实是那些看似平常、却闪闪发光的每一天。",
+        "吃饭弄花小脸，午睡踢掉被子，都是最珍贵的童年证据。",
+        "日子慢悠悠地过，你在不知不觉间悄悄长高。"
+      ],
+      "promptQuestions": [
+        "最近宝宝每天最爱干的一件小事是什么？",
+        "有没有一个让你哭笑不得的调皮瞬间？"
+      ],
+      "sampleCaptions": [
+        "认真吃面条的样子，连鼻尖都沾上了番茄酱。",
+        "午后阳光照在睫毛上，这一刻全世界都安静下来。",
+        "明明困得睁不开眼，手里还是紧紧攥着小恐龙。"
+      ]
+    },
+    {
+      "chapterId": "ch_little_firsts",
+      "title": "小小的第一次",
+      "altTitles": ["悄悄长大的证据", "勇敢的新本领", "成长里程碑"],
+      "isDefault": true,
+      "order": 3,
+      "photoRange": { "min": 1, "recommendedLight": 4, "recommendedStandard": 8 },
+      "recommendedLayouts": ["chapter_divider", "photo_story_spread", "one_large_two_small"],
+      "epigraphOptions": [
+        "每一次笨拙又认真的尝试，都是你走向大世界的一小步。",
+        "长出第一颗小牙，迈出第一步，你在自己的节奏里慢慢盛开。",
+        "原来长大不是突然发生的，而是藏在无数个“第一次”里。"
+      ],
+      "promptQuestions": [
+        "这一年里，宝宝学会的哪项新本领最让你惊喜？",
+        "那一天发生了什么？当时你们的心情是怎样的？"
+      ],
+      "sampleCaptions": [
+        "没扶沙发，自己摇摇晃晃走了三步，扑进怀里的时候笑出了声。",
+        "第一次踩进沙滩，起初缩着小脚丫不敢动，十分钟后不肯回家。"
+      ]
+    },
+    {
+      "chapterId": "ch_surrounded_by_love",
+      "title": "被爱包围的瞬间",
+      "altTitles": ["有你们在身旁", "爱你的大人们", "我们是一家人"],
+      "isDefault": true,
+      "order": 4,
+      "photoRange": { "min": 1, "recommendedLight": 8, "recommendedStandard": 12 },
+      "recommendedLayouts": ["chapter_divider", "full_bleed_spread", "grid_four_spread", "dual_vertical_spread"],
+      "epigraphOptions": [
+        "谢谢你让我们成为大人，也重新找回看世界的惊喜。",
+        "所有奔赴向你的怀抱，都在告诉你：这个世界很爱你。",
+        "未来不管走多远，回头看，我们一直在。"
+      ],
+      "promptQuestions": [
+        "和宝宝在一起时，家人做过最暖心的一件事是什么？",
+        "有没有一张合影，你希望宝宝长大后一定要看到？"
+      ],
+      "sampleCaptions": [
+        "骑在爸爸肩头看风景，那是全世界最高的观景台。",
+        "外婆总把最好的留给你，而你总把最甜的笑留给外婆。",
+        "普通的一天，因为我们在一起，就变成了好日子。"
+      ]
+    },
+    {
+      "chapterId": "ch_letter_to_you",
+      "title": "写给你的话",
+      "altTitles": ["给未来的你", "一封慢递信", "岁岁祝福"],
+      "isDefault": true,
+      "isTextOnlySupported": true,
+      "order": 5,
+      "photoRange": { "min": 0, "recommendedLight": 0, "recommendedStandard": 0 },
+      "recommendedLayouts": ["letter_blessing_spread"],
+      "epigraphOptions": [
+        "在时光溜走之前，把此刻想对你说的话印成纸页。"
+      ],
+      "promptQuestions": [
+        "如果这本相册在孩子 18 岁时再次被翻开，你最想告诉 TA 什么？",
+        "关于这一年的陪伴，有没有一句平时没说出口的感谢或祝愿？"
+      ],
+      "sampleCaptions": []
+    },
+    {
+      "chapterId": "ch_newborn",
+      "title": "初生档案",
+      "altTitles": ["欢迎来到人间", "小小的你"],
+      "isDefault": false,
+      "order": 10,
+      "photoRange": { "min": 1, "recommendedLight": 3, "recommendedStandard": 5 },
+      "recommendedLayouts": ["chapter_divider", "photo_story_spread", "dual_vertical_spread"],
+      "epigraphOptions": [
+        "世界很大，你很小，谢谢你穿过人海来到我们身边。"
+      ],
+      "promptQuestions": [
+        "宝宝出生那一刻，你第一眼见到 TA 的感受是什么？"
+      ],
+      "sampleCaptions": [
+        "第一次把你抱在怀里，轻得像捧着一朵云。"
+      ]
+    },
+    {
+      "chapterId": "ch_first_birthday",
+      "title": "周岁与抓周",
+      "altTitles": ["你好，一岁", "人生第一岁"],
+      "isDefault": false,
+      "order": 11,
+      "photoRange": { "min": 1, "recommendedLight": 4, "recommendedStandard": 6 },
+      "recommendedLayouts": ["chapter_divider", "one_large_two_small", "grid_four_spread"],
+      "epigraphOptions": [
+        "小小的人生第一岁，不管抓起什么，都是你热爱的模样。"
+      ],
+      "promptQuestions": [
+        "周岁抓周抓到了什么？大家当时怎么笑的？"
+      ],
+      "sampleCaptions": [
+        "在一堆物件里毫不犹豫挑中了心头好，全场跟着笑翻。"
+      ]
+    },
+    {
+      "chapterId": "ch_little_explorer",
+      "title": "小小探索家",
+      "altTitles": ["去看大世界", "户外撒欢记"],
+      "isDefault": false,
+      "order": 12,
+      "photoRange": { "min": 1, "recommendedLight": 4, "recommendedStandard": 8 },
+      "recommendedLayouts": ["chapter_divider", "full_bleed_spread", "one_large_two_small"],
+      "epigraphOptions": [
+        "蹲下来看蚂蚁、追泡泡、踩水坑，你眼里全是了不起的风景。"
+      ],
+      "promptQuestions": [
+        "带宝宝出门玩，TA 对什么事物最着迷？"
+      ],
+      "sampleCaptions": [
+        "蹲在草坪边看了十分钟蚂蚁搬家，怎么喊都不肯走。"
+      ]
+    },
+    {
+      "chapterId": "ch_funny_faces",
+      "title": "小小表情包",
+      "altTitles": ["古灵精怪", "百变小脸蛋"],
+      "isDefault": false,
+      "order": 13,
+      "photoRange": { "min": 2, "recommendedLight": 4, "recommendedStandard": 6 },
+      "recommendedLayouts": ["chapter_divider", "grid_four_spread"],
+      "epigraphOptions": [
+        "哭鼻子、皱眉头、哈哈大笑，每一种情绪都值得被好好收藏。"
+      ],
+      "promptQuestions": [
+        "宝宝最经典的招牌表情或小脾气是什么？"
+      ],
+      "sampleCaptions": [
+        "三秒前还在掉金豆子，三秒后看见泡泡又破涕为笑。"
+      ]
+    },
+    {
+      "chapterId": "ch_kid_quotes",
+      "title": "童言童语录",
+      "altTitles": ["小小哲学家", "你说的那些话"],
+      "isDefault": false,
+      "order": 14,
+      "photoRange": { "min": 1, "recommendedLight": 2, "recommendedStandard": 4 },
+      "recommendedLayouts": ["chapter_divider", "photo_story_spread"],
+      "epigraphOptions": [
+        "你用最天真的词句，替大人们重新翻译了这个世界。"
+      ],
+      "promptQuestions": [
+        "记下 1~3 句宝宝最近说过的、让你瞬间融化或大笑的话。"
+      ],
+      "sampleCaptions": [
+        "你指着月亮说：“妈妈，月亮今天忘记吃晚饭，只剩一半啦。”"
+      ]
+    },
+    {
+      "chapterId": "ch_kindergarten",
+      "title": "幼儿园与小伙伴",
+      "altTitles": ["小小社交家", "背起小书包"],
+      "isDefault": false,
+      "order": 15,
+      "photoRange": { "min": 1, "recommendedLight": 4, "recommendedStandard": 6 },
+      "recommendedLayouts": ["chapter_divider", "one_large_two_small", "dual_vertical_spread"],
+      "epigraphOptions": [
+        "背上小书包，你开始拥有属于自己的小秘密和好朋友。"
+      ],
+      "promptQuestions": [
+        "宝宝回来最爱跟你分享幼儿园里的哪件事？"
+      ],
+      "sampleCaptions": [
+        "背着小书包头也不回地走进教室，原来你比我们想象的更勇敢。"
+      ]
+    },
+    {
+      "chapterId": "ch_friends_wishes",
+      "title": "亲友的祝福",
+      "altTitles": ["爱你的大人们", "祝福留言墙"],
+      "isDefault": false,
+      "isTextOnlySupported": true,
+      "order": 16,
+      "photoRange": { "min": 0, "recommendedLight": 2, "recommendedStandard": 4 },
+      "recommendedLayouts": ["chapter_divider", "letter_blessing_spread", "dual_vertical_spread"],
+      "epigraphOptions": [
+        "爱你的大人们，悄悄把祝愿折进了这几页纸里。"
+      ],
+      "promptQuestions": [
+        "邀请亲友每人写下一句最想对宝宝说的话。"
+      ],
+      "sampleCaptions": []
+    }
+  ],
+  "blessingLibrary": [
+    {
+      "id": "bl_parents_1st_bday",
+      "role": "parents",
+      "occasion": "first_birthday",
+      "slotType": "letterBody",
+      "title": "周岁 · 温柔感恩",
+      "text": "亲爱的{childNickname}：\n谢谢你选中我们，成为你的爸爸妈妈。\n过去这一年，我们一起度过了无数手忙脚乱的深夜，也收获了太多被你瞬间治愈的清晨。从皱巴巴的小小一团，到如今会咧嘴大笑、张开双臂要抱抱，你每天都在教我们重新认识「爱」这件事。\n一岁快乐，宝贝。不用急着长大，也不用成为多么厉害的大人，只愿你健康平安，自由自在，永远记得有人无条件爱着你。"
+    },
+    {
+      "id": "bl_parents_toddler",
+      "role": "parents",
+      "occasion": "yearly_growth",
+      "slotType": "letterBody",
+      "title": "萌娃年度 · 日常治愈",
+      "text": "致慢慢长大的{childNickname}：\n这一年你学会了好多新本领，走路越来越稳，话也越来越多，小脑袋里装满了奇奇怪怪的问题。\n整理这些照片时，我们一边笑，一边又舍不得你长得太快。其实爸爸妈妈并没有什么了不起的心愿，只希望你吃得香、睡得好，遇到喜欢的花就停下来看看，跌倒了拍拍膝盖还能笑着往前跑。\n往前走吧，小小冒险家，回头时，家永远亮着灯。"
+    },
+    {
+      "id": "bl_parents_future_letter",
+      "role": "parents",
+      "occasion": "yearly_growth",
+      "slotType": "letterBody",
+      "title": "写给未来的慢递信",
+      "text": "亲爱的{childNickname}：\n写下这页字的时候，你正处于爱问「为什么」、一见到水坑就想踩进去的年纪。\n将来有一天，当你长到比爸爸还高、不再需要牵着妈妈的手过马路时，也许你已经记不清这些细碎的日子了。所以我们在时光溜走之前，把它们印成了书。\n愿未来的你翻开这一页，能重新感到童年晒过的太阳、吹过的晚风，以及当时我们看向你时，满眼藏不住的欢喜。生日快乐，愿你永远真诚、勇敢、眼里有光。"
+    },
+    {
+      "id": "bl_parents_hundred_days",
+      "role": "parents",
+      "occasion": "hundred_days",
+      "slotType": "letterBody",
+      "title": "满月/百天 · 初见柔软",
+      "text": "你好呀，{childNickname}：\n来到这个世界的前一百天，你大多时候都在乖乖吃奶、认真睡觉，偶尔醒来睁着乌溜溜的大眼睛打量我们。\n虽然还听不懂我们在说什么，但你一定能感受到每一次轻声哄睡和紧紧拥抱。\n欢迎来到人间，愿这世间所有的温柔与善意，都轻轻落在你身旁。"
+    },
+    {
+      "id": "bl_grandparents_warm",
+      "role": "grandparents",
+      "occasion": "any",
+      "slotType": "letterBody",
+      "title": "祖辈 · 质朴慈爱",
+      "text": "我们最疼爱的{childNickname}：\n看着你从那么小一点，长成如今会跑会笑的小家伙，我们每天心里都像揣了蜜一样甜。\n我们不求你多有出息，只盼你平平安安、健健康康、顺顺利利，每天都开开心心吃饭，无忧无虑长大。只要你需要，我们永远给你留着最甜的果子和最暖的怀抱。"
+    },
+    {
+      "id": "bl_grandparents_company",
+      "role": "grandparents",
+      "occasion": "any",
+      "slotType": "letterBody",
+      "title": "祖辈 · 隔代陪伴",
+      "text": "宝贝{childNickname}：\n谢谢你给家里带来了这么多笑声。你牵着我们的手去公园看小鸭子、赖在怀里听故事的下午，是我们最舒心的时光。\n愿你像小树苗一样，迎着太阳，扎根在爱里，一天比一天壮实、自在。"
+    },
+    {
+      "id": "bl_relatives_warm",
+      "role": "relatives_friends",
+      "occasion": "birthday_gift",
+      "slotType": "letterBody",
+      "title": "亲友赠礼 · 温暖轻盈",
+      "text": "亲爱的{childNickname}，{milestoneLabel}！\n看着你一天天长大，真是一件让人打心底里开心的事。愿你永远保有对世界的好奇心，想笑就大声笑，想去哪里就勇敢奔跑，平安顺遂，被爱包围。"
+    },
+    {
+      "id": "bl_relatives_playful",
+      "role": "relatives_friends",
+      "occasion": "birthday_gift",
+      "slotType": "letterBody",
+      "title": "亲友赠礼 · 俏皮有爱",
+      "text": "致酷酷的小朋友{childNickname}：\n欢迎解锁人生的新一关！这一年也请继续开开心心干饭、痛痛快快玩耍、少摔跤多捡宝。愿你成长的路上，永远有好天气、好朋友和吃不完的小甜点！"
+    },
+    {
+      "id": "bl_short_01",
+      "role": "any",
+      "occasion": "any",
+      "slotType": "photoCaption",
+      "title": "短祝福 1",
+      "text": "祝小朋友岁岁平安，每天都有新发现，永远笑得没心没肺。"
+    },
+    {
+      "id": "bl_short_02",
+      "role": "any",
+      "occasion": "any",
+      "slotType": "photoCaption",
+      "text": "愿你慢慢长大，一路晴朗，始终被温柔与好运偏爱。"
+    },
+    {
+      "id": "bl_short_03",
+      "role": "any",
+      "occasion": "any",
+      "slotType": "photoCaption",
+      "text": "小小孩，生日快乐！愿你永远自由、健康、好奇心满满。"
+    },
+    {
+      "id": "bl_short_04",
+      "role": "any",
+      "occasion": "any",
+      "slotType": "photoCaption",
+      "text": "很高兴见证你的成长，愿每一岁都比上一岁更明朗。"
+    }
+  ],
+  "fillInBlankTemplates": [
+    {
+      "id": "fib_parents_yearly",
+      "role": "parents",
+      "slotType": "letterBody",
+      "label": "年度成长填空信",
+      "template": "亲爱的{{childNickname}}，转眼你已经{{age}}啦。这一年里，你学会了{{newSkill}}，每天最着迷的事情是{{favoriteActivity}}，最常挂在嘴边的话是{{catchphrase}}。谢谢你带给我们的无数次大笑，新的一岁，只愿你{{wish}}。",
+      "fields": [
+        { "key": "age", "placeholder": "一岁 / 三岁" },
+        { "key": "newSkill", "placeholder": "自己吃饭 / 独立走路" },
+        { "key": "favoriteActivity", "placeholder": "推小推车 / 看挖土机" },
+        { "key": "catchphrase", "placeholder": "还要 / 抱抱" },
+        { "key": "wish", "placeholder": "平安健康、自由自在" }
+      ]
+    },
+    {
+      "id": "fib_story_moment",
+      "role": "any",
+      "slotType": "storyBody",
+      "label": "一件事微故事",
+      "template": "{{date}}，那天我们去了{{place}}。你第一次{{action}}，一开始还有点{{initialReaction}}，后来却{{laterReaction}}。真想把这一刻永远留住。",
+      "fields": [
+        { "key": "date", "placeholder": "2025.10.12" },
+        { "key": "place", "placeholder": "海边 / 动物园" },
+        { "key": "action", "placeholder": "踩进沙子里 / 喂小羊" },
+        { "key": "initialReaction", "placeholder": "害羞 / 缩着小手" },
+        { "key": "laterReaction", "placeholder": "笑得停不下来" }
+      ]
+    },
+    {
+      "id": "fib_gift_friend",
+      "role": "relatives_friends",
+      "slotType": "letterBody",
+      "label": "亲友送礼填空祝福",
+      "template": "亲爱的{{childNickname}}，祝你{{milestone}}！还记得上次见你时，你{{memoryDetail}}，一下子就把我萌化了。希望你永远{{wishWords}}，等下次见面，再带你去{{nextPromise}}！",
+      "fields": [
+        { "key": "milestone", "placeholder": "三岁生日快乐" },
+        { "key": "memoryDetail", "placeholder": "奶声奶气叫我阿姨" },
+        { "key": "wishWords", "placeholder": "健康、快乐" },
+        { "key": "nextPromise", "placeholder": "吃冰淇淋 / 去公园" }
+      ]
+    }
+  ],
+  "sampleBlueprint30Photos": {
+    "tier": "30_photos",
+    "innerPageCount": 32,
+    "spreadCount": 16,
+    "totalPhotos": 30,
+    "cover": { "layoutId": "cover_standard", "photos": 1 },
+    "spreads": [
+      { "index": 1, "chapterId": "front_profile", "layoutId": "photo_story_spread", "photos": 1, "note": "卷首小小档案卡" },
+      { "index": 2, "chapterId": "ch_first_glimpse", "layoutId": "chapter_divider", "photos": 1 },
+      { "index": 3, "chapterId": "ch_first_glimpse", "layoutId": "single_breath", "photos": 1, "note": "呼吸页 1" },
+      { "index": 4, "chapterId": "ch_first_glimpse", "layoutId": "one_large_two_small", "photos": 3 },
+      { "index": 5, "chapterId": "ch_daily_sparkles", "layoutId": "chapter_divider", "photos": 1 },
+      { "index": 6, "chapterId": "ch_daily_sparkles", "layoutId": "grid_four_spread", "photos": 4 },
+      { "index": 7, "chapterId": "ch_daily_sparkles", "layoutId": "dual_vertical_spread", "photos": 2 },
+      { "index": 8, "chapterId": "ch_daily_sparkles", "layoutId": "grid_four_spread", "photos": 4 },
+      { "index": 9, "chapterId": "ch_little_firsts", "layoutId": "chapter_divider", "photos": 0, "note": "纯文字大留白扉页" },
+      { "index": 10, "chapterId": "ch_little_firsts", "layoutId": "photo_story_spread", "photos": 1 },
+      { "index": 11, "chapterId": "ch_little_firsts", "layoutId": "one_large_two_small", "photos": 3 },
+      { "index": 12, "chapterId": "ch_surrounded_by_love", "layoutId": "chapter_divider", "photos": 1 },
+      { "index": 13, "chapterId": "ch_surrounded_by_love", "layoutId": "full_bleed_spread", "photos": 1, "note": "呼吸页 2 · 全家福跨页大片" },
+      { "index": 14, "chapterId": "ch_surrounded_by_love", "layoutId": "grid_four_spread", "photos": 4 },
+      { "index": 15, "chapterId": "ch_surrounded_by_love", "layoutId": "dual_vertical_spread", "photos": 2 },
+      { "index": 16, "chapterId": "ch_letter_to_you", "layoutId": "letter_blessing_spread", "photos": 0, "note": "纯文字情绪/祝福页" }
+    ],
+    "backCover": { "layoutId": "back_cover_standard", "photos": 0 }
+  }
+}
